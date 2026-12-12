@@ -1,10 +1,8 @@
 
 ### Nikita Pohrebniak · AI & Python Engineer
-I build Spring backends used in a real clinic, train deep learning models in Python, and I'm now building RAG systems.
+I build Spring backends used in a real clinic, train deep learning models in Python, and I'm now building RAG systems and learning ML and AI as part of my specialization in PJATK.
 
 **Part-time Full Stack Engineer on Helaris** · CS student (AI) at PJATK, Warsaw
-
-I build Spring backends used in a real clinic, train deep learning models in Python, and I'm now building RAG systems.
 
 ![Python](https://img.shields.io/badge/Python-161b22?style=flat&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-161b22?style=flat&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-161b22?style=flat&logo=keras&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-161b22?style=flat) ![NumPy](https://img.shields.io/badge/NumPy-161b22?style=flat&logo=numpy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-161b22?style=flat&logo=pandas&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-161b22?style=flat&logo=googlecolab&logoColor=white)
 
